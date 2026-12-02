@@ -59,26 +59,30 @@
                 </div>
 
                 <!-- Navigation / Filters -->
-                <nav class="category-nav flex flex-row overflow-x-auto lg:flex-col gap-6 lg:gap-8 pb-4 lg:pb-0 hide-scrollbar">
-                    <button class="js-category-filter js-category-filter-allCategories text-left text-sm tracking-wider uppercase flex items-center gap-3 text-gold-500 font-medium transition-colors whitespace-nowrap">
-                        <span class="w-8 h-[1px] bg-gold-500 hidden lg:block"></span> All Recipes
-                    </button>
-                    <button class="js-category-filter text-left text-sm tracking-wider uppercase flex items-center gap-3 text-gray-400 hover:text-offwhite transition-colors whitespace-nowrap">
-                        <span class="w-8 h-[1px] bg-transparent hidden lg:block"></span> Breakfast
-                    </button>
-                    <button class="js-category-filter text-left text-sm tracking-wider uppercase flex items-center gap-3 text-gray-400 hover:text-offwhite transition-colors whitespace-nowrap">
-                        <span class="w-8 h-[1px] bg-transparent hidden lg:block"></span> Starters
-                    </button>
-                    <button class="js-category-filter text-left text-sm tracking-wider uppercase flex items-center gap-3 text-gray-400 hover:text-offwhite transition-colors whitespace-nowrap">
-                        <span class="w-8 h-[1px] bg-transparent hidden lg:block"></span> Salads & Soups
-                    </button>
-                    <button class="js-category-filter text-left text-sm tracking-wider uppercase flex items-center gap-3 text-gray-400 hover:text-offwhite transition-colors whitespace-nowrap">
-                        <span class="w-8 h-[1px] bg-transparent hidden lg:block"></span> Main Course
-                    </button>
-                    <button class="js-category-filter js-category-filter-favourite text-left text-sm tracking-wider uppercase flex items-center gap-3 text-gray-400 hover:text-offwhite transition-colors whitespace-nowrap">
-                        <span class="w-8 h-[1px] bg-transparent hidden lg:block"></span> Favourites
-                    </button>
-                </nav>
+               <!-- Navigation / Filters -->
+<nav class="category-nav flex flex-row overflow-x-auto lg:flex-col gap-6 lg:gap-8 pb-4 lg:pb-0 hide-scrollbar">
+    <button data-category="All" class="js-category-filter js-category-filter-allCategories text-left text-sm tracking-wider uppercase flex items-center gap-3 text-gold-500 font-medium transition-colors whitespace-nowrap">
+        <span class="js-active-line w-8 h-[1px] bg-gold-500 hidden lg:block"></span> All Recipes
+    </button>
+    <button data-category="Breakfast" class="js-category-filter text-left text-sm tracking-wider uppercase flex items-center gap-3 text-gray-400 hover:text-offwhite transition-colors whitespace-nowrap">
+        <span class="js-active-line w-8 h-[1px] bg-transparent hidden lg:block"></span> Breakfast
+    </button>
+    <button data-category="Starters" class="js-category-filter text-left text-sm tracking-wider uppercase flex items-center gap-3 text-gray-400 hover:text-offwhite transition-colors whitespace-nowrap">
+        <span class="js-active-line w-8 h-[1px] bg-transparent hidden lg:block"></span> Starters
+    </button>
+    <button data-category="Salads & Soups" class="js-category-filter text-left text-sm tracking-wider uppercase flex items-center gap-3 text-gray-400 hover:text-offwhite transition-colors whitespace-nowrap">
+        <span class="js-active-line w-8 h-[1px] bg-transparent hidden lg:block"></span> Salads & Soups
+    </button>
+    <button data-category="Main Course" class="js-category-filter text-left text-sm tracking-wider uppercase flex items-center gap-3 text-gray-400 hover:text-offwhite transition-colors whitespace-nowrap">
+        <span class="js-active-line w-8 h-[1px] bg-transparent hidden lg:block"></span> Main Course
+    </button>
+    <button data-category="Dessert" class="js-category-filter text-left text-sm tracking-wider uppercase flex items-center gap-3 text-gray-400 hover:text-offwhite transition-colors whitespace-nowrap">
+        <span class="js-active-line w-8 h-[1px] bg-transparent hidden lg:block"></span> Dessert
+    </button>
+    <button data-category="Favourites" class="js-category-filter js-category-filter-favourite text-left text-sm tracking-wider uppercase flex items-center gap-3 text-gray-400 hover:text-offwhite transition-colors whitespace-nowrap">
+        <span class="js-active-line w-8 h-[1px] bg-transparent hidden lg:block"></span> Favourites
+    </button>
+</nav>
             </div>
             
             <!-- User/Profile area (Decorative) -->
@@ -88,8 +92,6 @@
             </div>
         </aside>
 
-
-        
         <!-- ================= MAIN CONTENT ================= -->
         <main class="main-content flex-1 lg:ml-64 p-6 md:p-12 xl:p-16">
             
@@ -103,7 +105,7 @@
                 </div>
 
                 <!-- Add Recipe Button -->
-                <button class="add-recipe-btn js-open-add-modal flex items-center gap-3 bg-gold-500 hover:bg-gold-400 text-charcoal-900 px-6 py-3 rounded-none text-sm font-medium tracking-wide uppercase transition-all  hover:translate-x-[2px] hover:translate-y-[2px]">
+                <button class="add-recipe-btn js-open-add-modal flex items-center gap-3 bg-gold-500 hover:bg-gold-400 text-charcoal-900 px-6 py-3 rounded-none text-sm font-medium tracking-wide uppercase transition-all hover:translate-x-[2px] hover:translate-y-[2px]">
                     <i class="fa-solid fa-plus"></i> Add Recipe
                 </button>
             </header>
@@ -114,26 +116,16 @@
             </div>
 
             <!-- ================= RECIPE GRID ================= -->
-            <div class="recipe-grid grid grid-flow-col grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-x-10 gap-y-16">
-
-             
-
-           
-
+            <div class="recipe-grid grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-x-10 gap-y-16">
             </div>
         </main>
     </div>
 
     <!-- ================= RECIPE DETAILS MODAL ================= -->
-    <!-- Add 'hidden' class to root div to hide. Removed for structural preview, assuming JS will control it. -->
-      <div class="recipe-modal-backdrop fixed inset-0 z-50  items-center justify-center p-4 bg-charcoal-900/90 backdrop-blur-md hidden transition-opacity"></div>
-
-    </div>
-   
-    <!-- in extra and script.js -->
+    <div class="recipe-modal-backdrop fixed inset-0 z-50 flex items-center justify-center p-4 bg-charcoal-900/90 backdrop-blur-md hidden transition-opacity"></div>
 
     <!-- ================= ADD RECIPE MODAL ================= -->
-    <div class="add-recipe-modal-backdrop fixed inset-0 z-50 flex hidden items-center justify-center p-4 bg-charcoal-900/90 backdrop-blur-md  transition-opacity">
+    <div class="add-recipe-modal-backdrop fixed inset-0 z-50 flex hidden items-center justify-center p-4 bg-charcoal-900/90 backdrop-blur-md transition-opacity">
         
         <div class="add-recipe-window relative w-full max-w-2xl bg-charcoal-800 rounded-lg shadow-2xl p-8 md:p-12 border border-white/10 max-h-[90vh] overflow-y-auto hide-scrollbar">
             
@@ -158,7 +150,7 @@
                         <label class="block text-xs uppercase tracking-widest text-gray-400 mb-2">Category</label>
                         <select class="js-input-category w-full bg-charcoal-900 border border-white/10 p-3 text-sm text-offwhite focus:outline-none focus:border-gold-500 transition-colors appearance-none">
                             <option value="Breakfast">Breakfast</option>
-                            <option value="Starter">Starter</option>
+                            <option value="Starters">Starters</option>
                             <option value="Salads & Soups">Salads & Soups</option>
                             <option value="Main Course">Main Course</option>
                             <option value="Dessert">Dessert</option>
@@ -170,28 +162,29 @@
                     </div>
                 </div>
                 <div class="flex flex-col md:flex-row gap-6">
-                 
                     <div class="flex-1">
                         <label class="block text-xs uppercase tracking-widest text-gray-400 mb-2">Prep Time</label>
-                        <input type="url" class="prep-time w-full bg-charcoal-900 border border-white/10 p-3 text-sm text-offwhite focus:outline-none focus:border-gold-500 transition-colors" placeholder="15 mins">
+                        <input type="text" class="prep-time w-full bg-charcoal-900 border border-white/10 p-3 text-sm text-offwhite focus:outline-none focus:border-gold-500 transition-colors" placeholder="15 mins">
                     </div>
                     <div class="flex-1">
                         <label class="block text-xs uppercase tracking-widest text-gray-400 mb-2">Cook Time</label>
-                        <input type="url" class="cook-time w-full bg-charcoal-900 border border-white/10 p-3 text-sm text-offwhite focus:outline-none focus:border-gold-500 transition-colors" placeholder="40 mins">
+                        <input type="text" class="cook-time w-full bg-charcoal-900 border border-white/10 p-3 text-sm text-offwhite focus:outline-none focus:border-gold-500 transition-colors" placeholder="40 mins">
                     </div>
                 </div>
 
                 <!-- Textarea: Ingredients -->
                 <div>
                     <label class="block text-xs uppercase tracking-widest text-gray-400 mb-2">Ingredients <span class="text-gray-600 capitalize tracking-normal">(one per line)</span></label>
-                    <textarea class="js-input-ingredients w-full bg-charcoal-900 border border-white/10 p-3 text-sm text-offwhite focus:outline-none focus:border-gold-500 transition-colors min-h-[100px]" placeholder="1 cup flour&#10;2 eggs&#10;pinch of salt..."></textarea>
+                    <textarea class="js-input-ingredients w-full bg-charcoal-900 border border-white/10 p-3 text-sm text-offwhite focus:outline-none focus:border-gold-500 transition-colors min-h-[100px]" placeholder="1 cup flour
+2 eggs
+pinch of salt..."></textarea>
                 </div>
 
                 <!-- Textarea: Steps -->
                 <div>
                     <label class="block text-xs uppercase tracking-widest text-gray-400 mb-2">Method</label>
                     <textarea class="js-input-steps w-full bg-charcoal-900 border border-white/10 p-3 text-sm text-offwhite focus:outline-none focus:border-gold-500 transition-colors min-h-[120px]" placeholder="Heat oil in a pan and fry the onions until golden brown.
-Add garlic paste and chicken, then cook for 10 minutes. "></textarea>
+Add garlic paste and chicken, then cook for 10 minutes."></textarea>
                 </div>
 
                 <!-- Submit Button -->
@@ -214,6 +207,6 @@ Add garlic paste and chicken, then cook for 10 minutes. "></textarea>
             scrollbar-width: none;
         }
     </style>
+    <script src="script.js"></script>
 </body>
-<script src="script.js"></script>
 </html>
