@@ -2,7 +2,6 @@
 
 A vanilla JavaScript recipe book app built to practice JS logic: arrays of objects, DOM rendering, event delegation and localStorage. Styled with Tailwind CSS.
 
-> **Note:** The goal of this project was JS logic practice, not UI/UX design. The UI layout was generated with AI, and all the JavaScript was written by me.
 
 ## Features
 
