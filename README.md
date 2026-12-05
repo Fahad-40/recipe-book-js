@@ -18,7 +18,7 @@ A vanilla JavaScript recipe book app built to practice JS logic: arrays of objec
 
 - HTML
 - Tailwind CSS
-- Vanilla JavaScript (no frameworks or libraries)
+- JavaScript (no frameworks or libraries)
 
 ## What I Practiced
 
