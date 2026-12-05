@@ -42,3 +42,12 @@ Each recipe is an object with these fields: `id`, `title`, `category`, `ingredie
 
 No installation or build step is needed.
 
+## Future Improvements
+
+- Edit an existing recipe
+- Add custom categories
+- Combine search and category filters
+- Ingredient scaler based on servings
+- Shopping list builder
+- Cooking timer
+- UI/UX redesign
